@@ -71,7 +71,7 @@ Systems Design, Workforce Planning
 
 **Project Type:** Graduate Research & Systems Design Proposal
 
-[View Full Proposal](/awrn-report.pdf) |
+[View Full Proposal](/awrn-proposal.pdf) |
 [Watch Presentation](https://youtu.be/v938aD-qCdw?si=Yty0wLuMtDT6GKhr)
 
 ---
