@@ -144,3 +144,11 @@ footer {
         width: auto;
     }
 }
+/* hide default template branding */
+footer {
+    display: none;
+}
+
+header p.view {
+    display: none;
+}
