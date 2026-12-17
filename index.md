@@ -1,13 +1,16 @@
 # Portfolio
 
-Welcome to my portfolio! I am a graduate student at
-Marquette University with interests in people analytics,
-business intelligence, organizational psychology, and
-data-driven decision-making.
+# About Me
 
-My work focuses on translating complex data into
-meaningful insights and actionable organizational
-recommendations.
+I am a graduate student at Marquette University with interests in the intersection of industrial-organizational psychology, data analytics, and business intelligence.
+
+My work focuses on leveraging statistical analysis, predictive modeling, and data visualization to better understand organizational challenges and inform strategic decision-making. I am particularly interested in workforce analytics, organizational performance, and applying data-driven solutions to complex business problems.
+
+Below is a selection of projects demonstrating my technical capabilities, research experience, and approach to solving real-world problems.
+
+---
+
+## Selected Projects
 
 ---
 
