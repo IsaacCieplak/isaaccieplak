@@ -1,17 +1,22 @@
 title: Isaac Cieplak
 
-logo: "/images/logo.png"
+logo: /images/logo.png
 
 description: >
   Graduate Student | Marquette University
   <br><br>
-  People Analytics, Business Intelligence & Organizational Psychology
+  Organizational Psychology | Data Analytics |
+  Business Intelligence
   <br><br>
-  Passionate about leveraging data to understand people, improve organizational performance, and drive strategic decision-making.
+  Bridging organizational science and data analytics
+  to understand people, improve performance,
+  and inform strategic decisions.
   <br><br>
-  <a href="https://www.linkedin.com/in/isaac-cieplak-977095215/">View My LinkedIn Profile</a>
-  <br><br>
-  <a href="https://github.com/isaaccieplak">View My GitHub</a>
+  <a href="https://www.linkedin.com/in/isaac-cieplak-977095215/">LinkedIn</a>
+  <br>
+  <a href="mailto:isaaccieplak@gmail.com">Contact Me</a>
+
+show_downloads: false
 
 remote_theme: pages-themes/minimal@v0.2.0
 
