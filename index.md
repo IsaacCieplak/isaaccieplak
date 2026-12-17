@@ -12,10 +12,6 @@ Below is a selection of projects demonstrating my technical capabilities, resear
 
 ## Selected Projects
 
----
-
-## Selected Projects
-
 ### Workforce Intelligence: Employee Experiences (2002–2022)
 
 ![Workforce Intelligence Analysis](/images/gss2-cover.png)
