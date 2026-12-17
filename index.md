@@ -49,8 +49,6 @@ Data Visualization
 
 ### Airport Workforce Resilience Network (AWRN)
 
-### Airport Workforce Resilience Network (AWRN)
-
 ![AWRN Conceptual Dashboard](/images/awrn-cover.png)
 
 The Airport Workforce Resilience Network is a proposed
@@ -80,14 +78,40 @@ Systems Design, Workforce Planning
 
 ### Airline Arrival Delay Analysis
 
-An analysis of over half a million domestic flight
-records examining the relationship between flight
-scheduling characteristics and arrival delays.
+![Airline Arrival Delay Analysis](/images/airline-cover.png)
 
-**Tools:** R, RStudio, ggplot2
+How do flight scheduling characteristics influence
+the likelihood of airline arrival delays?
 
-**Methods:** Data Cleaning, Logistic Regression,
-Predictive Analytics, Data Visualization
+Using over half a million domestic flight records
+from the Bureau of Transportation Statistics for
+January 2026, this project examines the relationship
+between departure time, day of the week, and the
+probability of arrival delays.
+
+Logistic regression models were developed to examine
+individual and interaction effects between scheduling
+characteristics. Findings were translated into
+operational recommendations to support airline
+scheduling and resource allocation.
+
+This collaborative research project involved my
+primary responsibility for data acquisition, data
+cleaning, statistical modeling, and visualization.
+
+**Tools:** R, RStudio, ggplot2, tidyverse
+
+**Methods:** Exploratory Data Analysis, Binary
+Logistic Regression, Interaction Effects,
+Data Visualization
+
+**Skills:** Operational Analytics, Predictive Modeling,
+Data Storytelling, Business Intelligence
+
+[View Presentation](/airline-presentation.pdf) |
+[View R Code](/airline-analysis.R)
+
+---
 
 ---
 ### People Analytics: Employee Sustainability
