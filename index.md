@@ -1,35 +1,66 @@
-## Portfolio
+# Portfolio
+
+Welcome to my portfolio! I am a graduate student at
+Marquette University with interests in people analytics,
+business intelligence, organizational psychology, and
+data-driven decision-making.
+
+My work focuses on translating complex data into
+meaningful insights and actionable organizational
+recommendations.
 
 ---
 
-### Category Name 1 
+## Selected Projects
 
-[Project 1 Title](/sample_page)
-<img src="images/dummy_thumbnail.jpg?raw=true"/>
+### Workforce Intelligence: Employee Experiences (2002–2022)
 
----
-[Project 2 Title](/pdf/sample_presentation.pdf)
-<img src="images/dummy_thumbnail.jpg?raw=true"/>
+A longitudinal analysis of employee experiences, workplace
+demands, and organizational outcomes using six waves of
+General Social Survey (GSS) data.
 
----
-[Project 3 Title](http://example.com/)
-<img src="images/dummy_thumbnail.jpg?raw=true"/>
+**Tools:** R, RStudio, Statistical Modeling
 
----
-
-### Category Name 2
-
-- [Project 1 Title](http://example.com/)
-- [Project 2 Title](http://example.com/)
-- [Project 3 Title](http://example.com/)
-- [Project 4 Title](http://example.com/)
-- [Project 5 Title](http://example.com/)
+**Methods:** Regression, Clustering, Forecasting,
+Monte Carlo Simulation
 
 ---
 
+### Airport Workforce Resilience Network (AWRN)
 
+A proposed workforce intelligence system designed to
+integrate airport staffing and operational data to
+support organizational coordination and decision-making.
 
+**Tools:** Cassandra, Neo4j, SQL
+
+**Methods:** Database Architecture, Data Modeling,
+Business Intelligence, Systems Design
 
 ---
-<p style="font-size:11px">Page template forked from <a href="https://github.com/evanca/quick-portfolio">evanca</a></p>
-<!-- Remove above link if you don't want to attibute -->
+
+### Airline Arrival Delay Analysis
+
+An analysis of over half a million domestic flight
+records examining the relationship between flight
+scheduling characteristics and arrival delays.
+
+**Tools:** R, RStudio, ggplot2
+
+**Methods:** Data Cleaning, Logistic Regression,
+Predictive Analytics, Data Visualization
+
+---
+
+## Technical Skills
+
+**Programming & Statistical Analysis:** R
+
+**Databases:** SQL, Cassandra, Neo4j
+
+**Analytics:** Regression, Clustering, PCA,
+Forecasting, Monte Carlo Simulation
+
+**Business & Organizational Science:** Workforce
+Analytics, Research Design, Business Intelligence,
+Organizational Psychology
