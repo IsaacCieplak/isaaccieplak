@@ -28,14 +28,32 @@ Monte Carlo Simulation
 
 ### Airport Workforce Resilience Network (AWRN)
 
-A proposed workforce intelligence system designed to
-integrate airport staffing and operational data to
-support organizational coordination and decision-making.
+### Airport Workforce Resilience Network (AWRN)
 
-**Tools:** Cassandra, Neo4j, SQL
+![AWRN Conceptual Dashboard](/images/awrn-cover.png)
 
-**Methods:** Database Architecture, Data Modeling,
-Business Intelligence, Systems Design
+The Airport Workforce Resilience Network is a proposed
+data-driven solution designed to address fragmented
+workforce information across airport organizations.
+
+The proposed system integrates workforce availability,
+staffing requirements, and operational data to improve
+organizational coordination and support proactive
+decision-making.
+
+The architecture leverages Cassandra and Neo4j to
+manage workforce data and identify operational
+dependencies across airport organizations.
+
+**Tools:** Cassandra, Neo4j, SQL, Hadoop
+
+**Skills:** Database Architecture, Business Intelligence,
+Systems Design, Workforce Planning
+
+**Project Type:** Graduate Research & Systems Design Proposal
+
+[View Full Proposal](/awrn-report.pdf) |
+[Watch Presentation](https://youtu.be/v938aD-qCdw?si=Yty0wLuMtDT6GKhr)
 
 ---
 
