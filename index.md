@@ -69,6 +69,42 @@ scheduling characteristics and arrival delays.
 Predictive Analytics, Data Visualization
 
 ---
+### People Analytics: Employee Sustainability
+
+![Employee Sustainability Analysis](/images/gss-cover.png)
+
+What makes work sustainable in the United States?
+
+Using data from the 2022 General Social Survey (GSS),
+this project examines workplace factors associated
+with job satisfaction and employees' intentions to
+seek new employment.
+
+The analysis focuses on 2,444 working respondents,
+exploring relationships between workload, workplace
+stress, management support, professional development,
+and work-life balance.
+
+Statistical and predictive modeling techniques were
+applied to identify patterns in employee experiences
+and inform evidence-based workforce retention
+strategies.
+
+**Tools:** R, RStudio
+
+**Methods:** Exploratory Data Analysis, Principal
+Component Analysis (PCA), Linear and Logistic
+Regression, K-Nearest Neighbors, Naive Bayes,
+Decision Trees, Model Validation
+
+**Skills:** People Analytics, Employee Retention,
+Predictive Modeling, Data Visualization,
+Organizational Research
+
+[View Full Report](/gss-report.pdf) |
+[View R Code](/gss-analysis.R)
+
+---
 
 ## Technical Skills
 
