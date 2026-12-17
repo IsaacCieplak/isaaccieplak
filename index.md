@@ -15,14 +15,35 @@ recommendations.
 
 ### Workforce Intelligence: Employee Experiences (2002–2022)
 
-A longitudinal analysis of employee experiences, workplace
-demands, and organizational outcomes using six waves of
-General Social Survey (GSS) data.
+![Workforce Intelligence Analysis](/images/gss2-cover.png)
 
-**Tools:** R, RStudio, Statistical Modeling
+How have employee experiences and workplace demands
+changed over the past two decades?
 
-**Methods:** Regression, Clustering, Forecasting,
-Monte Carlo Simulation
+Using six waves of General Social Survey (GSS) data
+from 2002 to 2022, this project examines historical
+patterns in workplace demands, supervisor support,
+work-life balance, and employee experiences.
+
+The analysis integrates statistical modeling,
+employee segmentation, forecasting, and simulation
+techniques to better understand workforce trends
+and inform organizational decision-making.
+
+**Tools:** R, RStudio
+
+**Methods:** Principal Component Analysis (PCA),
+Clustering, Multiple Linear Regression, Time Series
+Forecasting, Monte Carlo Simulation
+
+**Skills:** Workforce Analytics, Business Intelligence,
+Predictive Modeling, Employee Segmentation,
+Data Visualization
+
+[View Full Report](/gss2-report.pdf) |
+[View R Code](/gss2-analysis.R)
+
+---
 
 ---
 
